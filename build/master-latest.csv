@@ -600,7 +600,7 @@ Red wine,France,Rhône,Rhône Septentrionale,Domaine René Rostaing,"Côte-Rôti
 Red wine,France,Rhône,Rhône Septentrionale,Domaine René Rostaing,"Côte-Rôtie ""La Landonne""",2022,0.75,425,8981,Syrah,Côte-Rôtie AOC,,FALSE,
 Red wine,France,Rhône,Rhône Septentrionale,Domaine René Rostaing,"Côte-Rôtie ""Côte Blonde""",2022,0.75,490,8982,Syrah,Côte-Rôtie AOC,,FALSE,
 Red wine,France,Rhône,Rhône Septentrionale,Domaine René Rostaing,"Côte-Rôtie ""Côte Brune""",2022,0.75,695,8983,Syrah,Côte-Rôtie AOC,,FALSE,
-Red wine,France,Rhône,Rhône Méridionale,Domaine du Vieux Télégraphe,"""Télégramme"" Châteauneuf-du-Pape",2022,0.75,145,2443,"Grenache, Syrah, Mourvèdre, Cinsault",Châteauneuf-du-Pape AOC,,FALSE,
+Red wine,France,Rhône,Rhône Méridionale,Domaine du Vieux Télégraphe,"""Télégramme"" Châteauneuf-du-Pape",2023,0.75,145,2443,"Grenache, Syrah, Mourvèdre, Cinsault",Châteauneuf-du-Pape AOC,,FALSE,
 Red wine,France,Rhône,Rhône Méridionale,Domaine du Vieux Télégraphe,"""La Crau"" Châteauneuf-du-Pape",2021,0.75,235,8990,"Grenache, Mourvèdre, Syrah, Cinsault",Châteauneuf-du-Pape AOC,,FALSE,
 Red wine,France,Rhône,Rhône Méridionale,Domaine du Vieux Télégraphe,"""La Crau"" Châteauneuf-du-Pape",2018,0.75,260,2460,"Grenache, Mourvèdre, Syrah, Cinsault",Châteauneuf-du-Pape AOC,,TRUE,1
 Red wine,France,Rhône,Rhône Méridionale,Domaine du Vieux Télégraphe,"""La Crau"" Châteauneuf-du-Pape",2009,0.75,335,2571,"Grenache, Mourvèdre, Syrah, Cinsault",Châteauneuf-du-Pape AOC,,FALSE,
@@ -714,7 +714,7 @@ Red wine,Italy,Tuscany,Bolgheri,Marchesi Antinori,Matarocchio - Tenuta Guado al 
 Red wine,Italy,Tuscany,Bolgheri,Masseto,Massetino,2022,0.75,655,2717,Merlot,Toscana IGT,,FALSE,
 Red wine,Italy,Tuscany,Bolgheri,Masseto,Masseto,2019,0.75,2800,2651,Merlot,Toscana IGT,,FALSE,
 Red wine,Italy,Tuscany,Bolgheri,Masseto,Masseto,2020,0.75,2900,2659,Merlot,Toscana IGT,,FALSE,
-Red wine,Italy,Tuscany,Bolgheri,Masseto,Masseto - MAGNUM,2014,1.5,4800,2612,Merlot,Toscana IGT,,TRUE,2
+Red wine,Italy,Tuscany,Bolgheri,Masseto,Masseto - MAGNUM,2014,1.5,5800,2612,Merlot,Toscana IGT,,TRUE,2
 Red wine,Italy,Tuscany,Bolgheri,Masseto,Masseto - JEROBOAM,2005,3,9150,7614,Merlot,Toscana IGT,,TRUE,1
 Red wine,Italy,Tuscany,Bolgheri,Masseto,Masseto - MATHUSALEM,2005,6,21500,7617,Merlot,Toscana IGT,,TRUE,1
 Red wine,Italy,Tuscany,Montalcino,Mastrojanni,Rosso di Montalcino,2024,0.75,95,2699,Sangiovese,Rosso di Montalcino DOC,,FALSE,
@@ -722,13 +722,12 @@ Red wine,Italy,Tuscany,Montalcino,Mastrojanni,Brunello di Montalcino,2019,0.75,1
 Red wine,Italy,Tuscany,Chianti Classico,Mazzei – Castello di Fonterutoli,Chianti Classico,2019,0.75,120,9131,"Sangiovese, Malvasia Nera, Colorino",Chianti Classico Gran Selezione DOCG,,FALSE,
 Red wine,Italy,Tuscany,Chianti Classico,Montevertine,"""Pian del Ciampolo""",2023,0.75,135,8731,"Sangiovese, Canaiolo",Toscana IGT,,FALSE,
 Red wine,Italy,Tuscany,Chianti Classico,Montevertine,Montevertine,2018,0.75,180,2664,"Sangiovese, Canaiolo, Colorino",Toscana IGT,,FALSE,
-Red wine,Italy,Tuscany,Chianti Classico,Montevertine,"""Le Pergole Torte""",2022,0.75,480,8785,Sangiovese,Toscana IGT,,FALSE,
+Red wine,Italy,Tuscany,Chianti Classico,Montevertine,"""Le Pergole Torte""",2022,0.75,480,2617,Sangiovese,Toscana IGT,,FALSE,
 Red wine,Italy,Tuscany,Val di Cornia (Suvereto),Petra,Toscana Hebo,2022,0.75,70,2695,"Sangiovese, Merlot, Cabernet Sauvignon",Toscana IGT,,TRUE,1
 Red wine,Italy,Tuscany,Val di Cornia (Suvereto),Petra,Quercegobbe - Merlot,2023,0.75,100,8712,Merlot,Toscana IGT,,FALSE,
 Red wine,Italy,Tuscany,Val di Cornia (Suvereto),Petra,Toscana Hebo - MAGNUM,2023,1.5,140,7607,"Sangiovese, Merlot, Cabernet Sauvignon",Toscana IGT,,FALSE,
 Red wine,Italy,Tuscany,Montalcino,Poggio Antico,Rosso di Montalcino,2020,0.75,120,8733,Sangiovese,Rosso di Montalcino DOC,,FALSE,
 Red wine,Italy,Tuscany,Montalcino,Poggio Antico,Brunello di Montalcino,2018,0.75,210,2607,Sangiovese,Brunello di Montalcino DOCG,,FALSE,
-Red wine,Italy,Tuscany,Montalcino,Poggio Antico,Brunello di Montalcino Riserva,2016,0.75,370,8724,Sangiovese,Brunello di Montalcino DOCG Riserva,,FALSE,
 Red wine,Italy,Tuscany,Montepulciano,Poliziano,Vino Nobile di Montepulciano,2021,0.75,100,2661,Sangiovese,Vino Nobile di Montepulciano DOCG,,FALSE,
 Red wine,Italy,Tuscany,Montalcino,Ridolfi,Brunello di Montalcino,2017,0.75,120,9019,Sangiovese,Brunello di Montalcino DOCG,,FALSE,
 Red wine,Italy,Tuscany,Montalcino,Ridolfi,"Brunello di Montalcino ""Mercatale"" Riserva",2017,0.75,210,9020,Sangiovese,Brunello di Montalcino DOCG Riserva,,FALSE,
@@ -835,7 +834,7 @@ Red wine,US,California,Napa Valley,Heitz Cellar,Cabernet Sauvignon,2018,0.75,245
 Red wine,US,California,Napa Valley (Rutherford),Heitz Cellar,Trailside Vineyard - Cabernet Sauvignon,2018,0.75,445,9058,Cabernet Sauvignon,Napa Valley AVA,,FALSE,
 Red wine,US,California,Napa Valley (Oakville),Heitz Cellar,Martha's Vineyard - Cabernet Sauvignon,2017,0.75,775,9059,Cabernet Sauvignon,Napa Valley AVA,,FALSE,
 Red wine,US,California,Sonoma Coast,Occidental - S. & C. Kistler,"Bodega Headlands Vineyard ""Cuvée Elizabeth""",2022,0.75,240,9049,Pinot Noir,Sonoma Coast AVA,,FALSE,
-Red wine,US,California,Dry Creek Valley,Ridge Vineyards,"""East Bench"" Zinfandel",2019,0.75,125,2913,Zinfandel,Dry Creek Valley AVA (Sonoma County),,TRUE,1
+Red wine,US,California,Dry Creek Valley,Ridge Vineyards,"""East Bench"" Zinfandel",2019,0.75,130,2913,Zinfandel,Dry Creek Valley AVA (Sonoma County),,TRUE,1
 Red wine,US,California,Alexander Valley,Ridge Vineyards,Geyserville,2021,0.75,145,9050,"Zinfandel, Carignane, Petite Sirah",Alexander Valley AVA (Sonoma County),,FALSE,
 Red wine,US,California,Santa Cruz Mountains,Ridge Vineyards,Monte Bello,2022,0.75,750,9051,"Cabernet Sauvignon, Merlot, Petit Verdot",Santa Cruz Mountains AVA,,FALSE,
 Red wine,US,California,Napa Valley,Shafer,TD-9,2021,0.75,205,9052,"Cabernet Sauvignon, Merlot",Napa Valley AVA,,FALSE,
