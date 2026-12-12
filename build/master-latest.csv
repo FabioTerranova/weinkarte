@@ -186,7 +186,7 @@ White wine,France,Burgundy,Côte de Nuits,Domaine Comte Georges de Vogüé,Musig
 White wine,France,Burgundy,Côte de Beaune,Domaine François Carillon,Bourgogne Côte d'Or Chardonnay,2022,0.75,120,8814,Chardonnay,Bourgogne Côte d'Or AOC,,FALSE,
 White wine,France,Burgundy,Côte de Beaune,Domaine François Carillon,Puligny-Montrachet,2022,0.75,235,1442,Chardonnay,Puligny-Montrachet AOC,,FALSE,
 White wine,France,Burgundy,Côte de Beaune,Domaine François Carillon,"Puligny-Montrachet 1er Cru ""Les Champs Gain""",2023,0.75,370,8817,Chardonnay,Puligny-Montrachet Premier Cru AOC,,FALSE,
-White wine,France,Burgundy,Côte de Beaune,Domaine François Carillon,Puligny-Montrachet - MAGNUM,2023,1.5,490,8816,Chardonnay,Puligny-Montrachet AOC,,FALSE,
+White wine,France,Burgundy,Côte de Beaune,Domaine François Carillon,Puligny-Montrachet - MAGNUM,2023,1.5,490,6403,Chardonnay,Puligny-Montrachet AOC,,FALSE,
 White wine,France,Burgundy,Chablis,Domaine Gérard Duplessis,"Chablis Premier Cru ""Fourchaume""",2020,0.75,185,8578,Chardonnay,Chablis Premier Cru AOC,,FALSE,
 White wine,France,Burgundy,Côte de Beaune,Domaine Guy Amiot et Fils,"Chassagne-Montrachet 1er Cru ""Les Vergers""",2020,0.75,260,1468,Chardonnay,Chassagne-Montrachet Premier Cru AOC,,TRUE,2
 White wine,France,Burgundy,Côte de Beaune,Domaine Jacques Prieur,"Meursault ""Clos de Mazeray"" Monopole",2023,0.75,355,2732,Chardonnay,Meursault AOC,,FALSE,
@@ -328,15 +328,13 @@ Red wine,Switzerland,Graubünden,Bündner Herrschaft (Fläsch),Christian Hermann
 Red wine,Switzerland,Graubünden,Bündner Herrschaft (Fläsch),Christian Hermann,"Pinot Noir ""H""",2022,0.75,210,2248,Pinot Noir,Graubünden AOC,,FALSE,
 Red wine,Switzerland,Graubünden,Bündner Herrschaft (Fläsch),Christian Hermann,Fläscher Pinot Noir - MAGNUM,2018,1.5,230,7201,Pinot Noir,Graubünden AOC,,TRUE,1
 Red wine,Switzerland,Graubünden,Bündner Herrschaft (Malans),Donatsch,"""Passion"" - Pinot Noir - HALF bt.",2018,0.375,90,5203,Pinot Noir,Graubünden AOC,,FALSE,
-Red wine,Switzerland,Graubünden,Bündner Herrschaft (Malans),Donatsch,"""Passion"" - Pinot Noir",2022,0.75,175,8890,Pinot Noir,Graubünden AOC,,FALSE,
+Red wine,Switzerland,Graubünden,Bündner Herrschaft (Malans),Donatsch,"""Passion"" - Pinot Noir",2022,0.75,175,2239,Pinot Noir,Graubünden AOC,,FALSE,
 Red wine,Switzerland,Graubünden,Bündner Herrschaft (Malans),Donatsch,"""Unique"" - Pinot Noir Malans",2015,0.75,320,2244,Pinot Noir,Graubünden AOC,,FALSE,
-Red wine,Switzerland,Graubünden,Bündner Herrschaft (Malans),Donatsch,"""Unique"" - Pinot Noir Malans",2022,0.75,335,8891,Pinot Noir,Graubünden AOC,,FALSE,
 Red wine,Switzerland,Graubünden,Bündner Herrschaft (Jenins),Eichholz,"""Alte Reben"" - Pinot Noir",2020,0.75,180,2205,Pinot Noir,Graubünden AOC,,FALSE,
 Red wine,Switzerland,Graubünden,Bündner Herrschaft (Malans),Fromm,Malanser Pinot Noir - Village - HALF bt.,2024,0.375,60,5202,Pinot Noir,Graubünden AOC,,FALSE,
 Red wine,Switzerland,Graubünden,Bündner Herrschaft (Malans),Fromm,"""Selvenen"" Malanser Pinot Noir - HALF bt.",2022,0.375,110,8895,Pinot Noir,Graubünden AOC,,FALSE,
-Red wine,Switzerland,Graubünden,Bündner Herrschaft (Malans),Fromm,Malanser Pinot Noir - Village,2023,0.75,115,2225,Pinot Noir,Graubünden AOC,,FALSE,
-Red wine,Switzerland,Graubünden,Bündner Herrschaft (Malans),Fromm,"""Selvenen"" Malanser Pinot Noir",2022,0.75,150,8897,Pinot Noir,Graubünden AOC,,FALSE,
-Red wine,Switzerland,Graubünden,Bündner Herrschaft (Malans),Fromm,"""Selvenen"" Malanser Pinot Noir",2019,0.75,160,2245,Pinot Noir,Graubünden AOC,,FALSE,
+Red wine,Switzerland,Graubünden,Bündner Herrschaft (Malans),Fromm,Malanser Pinot Noir - Village,2023,0.75,115,8894,Pinot Noir,Graubünden AOC,,FALSE,
+Red wine,Switzerland,Graubünden,Bündner Herrschaft (Malans),Fromm,"""Selvenen"" Malanser Pinot Noir",2019,0.75,150,2245,Pinot Noir,Graubünden AOC,,FALSE,
 Red wine,Switzerland,Graubünden,Bündner Herrschaft (Malans),Fromm,"""Benvenuto"" Malanser Pinot Noir - Single Cask",2023,0.75,185,8898,Pinot Noir,Graubünden AOC,,FALSE,
 Red wine,Switzerland,Graubünden,Bündner Herrschaft (Malans),Fromm,"""Michel"" Malanser Pinot Noir",2022,0.75,220,8899,Pinot Noir,Graubünden AOC,,FALSE,
 Red wine,Switzerland,Graubünden,Bündner Herrschaft (Malans),Fromm,"""Selvenen"" Malanser Pinot Noir - MAGNUM",2022,1.5,280,8896,Pinot Noir,Graubünden AOC,,FALSE,
@@ -346,7 +344,7 @@ Red wine,Switzerland,Graubünden,Bündner Herrschaft (Jenins),Georg Schlegel,Jen
 Red wine,Switzerland,Graubünden,Bündner Herrschaft (Jenins),Georg Schlegel,"""Pradafant"" - Jeninser Pinot Noir",2020,0.75,140,2203,Pinot Noir,Graubünden AOC,,FALSE,
 Red wine,Switzerland,Graubünden,Bündner Herrschaft (Jenins),Georg Schlegel,"""Classic"" - Pinot Noir - MAGNUM",2024,1.5,140,7207,Pinot Noir,Graubünden AOC,,TRUE,1
 Red wine,Switzerland,Graubünden,Bündner Herrschaft (Jenins),Georg Schlegel,"""Saliser"" - Pinot Noir",2018,0.75,190,2234,Pinot Noir,Graubünden AOC,,FALSE,
-Red wine,Switzerland,Graubünden,Bündner Herrschaft (Malans),Liesch,Malanser Merlot,2022,0.75,140,2236,Merlot,Graubünden AOC,,FALSE,
+Red wine,Switzerland,Graubünden,Bündner Herrschaft (Malans),Liesch,Malanser Merlot,2022,0.75,130,2236,Merlot,Graubünden AOC,,FALSE,
 Red wine,Switzerland,Graubünden,Bündner Herrschaft (Maienfeld),Martina Hermann & Silas Hörler,"""Carsilias"" - Pinot Noir",2020,0.75,180,2241,Pinot Noir,Graubünden AOC,,TRUE,2
 Red wine,Switzerland,Graubünden,Bündner Herrschaft (Maienfeld),Möhr-Niggli,"""Pilgrim"" - Pinot Noir",2019,0.75,160,2217,Pinot Noir,Graubünden AOC,,FALSE,
 Red wine,Switzerland,Graubünden,Bündner Herrschaft (Jenins),Obrecht,Trocla Nera,2023,0.75,105,2207,Pinot Noir,Graubünden AOC,,FALSE,
@@ -389,7 +387,7 @@ Red wine,Switzerland,Valais,Sierre,Histoire d'Enfer,"""L'Enfer du Calcaire"" - C
 Red wine,Switzerland,Valais,Sierre,Histoire d'Enfer,Syrah - MAGNUM,2010,1.5,320,7204,Syrah,Valais AOC,,FALSE,
 Red wine,Switzerland,Valais,Vétroz,Jean-René Germanier,"""Réserve"" - Humagne Rouge",2015,0.75,125,2208,Humagne Rouge,Valais AOC,,FALSE,
 Red wine,Switzerland,Valais,Vétroz,Jean-René Germanier,"""Cayas"" - Syrah du Valais Reserve",2016,0.75,170,2214,Syrah,Valais AOC,,FALSE,
-Red wine,Switzerland,Valais,Chamoson,La Cave Ardévaz - Famille Boven,Syrah,2023,0.75,85,8907,Syrah,Valais AOC,,FALSE,
+Red wine,Switzerland,Valais,Chamoson,La Cave Ardévaz - Famille Boven,Syrah,2023,0.75,90,8907,Syrah,Valais AOC,,FALSE,
 Red wine,Switzerland,Valais,Fully,Marie-Thérèse Chappaz,Dôle de la Liaudisaz,2024,0.75,115,8909,"Pinot Noir, Gamay",Valais AOC,,FALSE,
 Red wine,Switzerland,Valais,Fully,Marie-Thérèse Chappaz,Dôle de la Liaudisaz,2018,0.75,120,2209,"Pinot Noir, Gamay",Valais AOC,,FALSE,
 Red wine,Switzerland,Valais,Fully,Marie-Thérèse Chappaz,"Grain Pinot - ""Les Dahrres"" vieilles vignes",2023,0.75,150,8910,Pinot Noir,Valais AOC,,FALSE,
@@ -466,7 +464,7 @@ Red wine,France,Burgundy,Côte de Nuits,Laurent Ponsot,"Griotte-Chambertin Grand
 Red wine,France,Burgundy,Côte de Beaune,Lucien Le Moine,Bourgogne Rouge,2022,0.75,430,8933,Pinot Noir,Bourgogne AOC,,FALSE,
 Red wine,France,Burgundy,Côte de Nuits,Lucien Le Moine,Clos de la Roche,2022,0.75,4440,8934,Pinot Noir,Clos de la Roche Grand Cru AOC,,FALSE,
 Red wine,France,Burgundy,Côte de Nuits,Lucien Le Moine,Romanée-Saint-Vivant,2022,0.75,5965,8935,Pinot Noir,Romanée-Saint-Vivant Grand Cru AOC,,FALSE,
-Red wine,France,Burgundy,Côte de Nuits,Olivier Bernstein,"Chambolle-Musigny 1er Cru ""Les Lavrottes""",2015,0.75,230,8942,Pinot Noir,Chambolle-Musigny Premier Cru AOC,,TRUE,1
+Red wine,France,Burgundy,Côte de Nuits,Olivier Bernstein,"Chambolle-Musigny 1er Cru ""Les Lavrottes""",2015,0.75,590,8942,Pinot Noir,Chambolle-Musigny Premier Cru AOC,,TRUE,1
 Red wine,France,Burgundy,Côte de Nuits,Olivier Bernstein,"Gevrey-Chambertin 1er Cru ""Les Champeaux""",2017,0.75,685,8943,Pinot Noir,Gevrey-Chambertin Premier Cru AOC,,FALSE,
 Red wine,France,Burgundy,Côte de Nuits,Olivier Bernstein,"Gevrey-Chambertin 1er Cru ""Les Cazetiers""",2017,0.75,750,8946,Pinot Noir,Gevrey-Chambertin Premier Cru AOC,,FALSE,
 Red wine,France,Burgundy,Côte de Nuits,Olivier Bernstein,"Gevrey-Chambertin 1er Cru ""Les Champeaux""",2019,0.75,770,8944,Pinot Noir,Gevrey-Chambertin Premier Cru AOC,,FALSE,
@@ -544,7 +542,7 @@ Red wine,France,Bordeaux,Saint-Julien,Château Langoa Barton,Château Langoa Bar
 Red wine,France,Bordeaux,Pauillac,Château Latour,Château Latour,1999,0.75,1485,2570,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Premier Cru Classé, Pauillac AOC",,TRUE,1
 Red wine,France,Bordeaux,Pauillac,Château Latour,Château Latour,2016,0.75,1580,2554,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Premier Cru Classé, Pauillac AOC",,FALSE,
 Red wine,France,Bordeaux,Pauillac,Château Latour,Château Latour,2008,0.75,1600,2451,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Premier Cru Classé, Pauillac AOC",,TRUE,2
-Red wine,France,Bordeaux,Pauillac,Château Latour,Château Latour,1995,0.75,1610,2464,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Premier Cru Classé, Pauillac AOC",,TRUE,2
+Red wine,France,Bordeaux,Pauillac,Château Latour,Château Latour,1995,0.75,1500,2464,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Premier Cru Classé, Pauillac AOC",,TRUE,2
 Red wine,France,Bordeaux,Pauillac,Château Latour,Château Latour,2015,0.75,1660,2553,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Premier Cru Classé, Pauillac AOC",,FALSE,
 Red wine,France,Bordeaux,Pauillac,Château Latour,Château Latour,2009,0.75,2695,2552,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Premier Cru Classé, Pauillac AOC",,FALSE,
 Red wine,France,Bordeaux,Pomerol,Château Le Pin,Château Le Pin,2006,0.75,5300,2527,Merlot,Pomerol AOC,,TRUE,1
@@ -555,7 +553,7 @@ Red wine,France,Bordeaux,Pauillac,Château Lynch-Bages,Château Lynch-Bages - MA
 Red wine,France,Bordeaux,Saint-Julien,Château Léoville Las Cases,Château Léoville Las Cases,2016,0.75,755,2569,"Cabernet Sauvignon, Merlot, Cabernet Franc","Deuxième Cru Classé, Saint-Julien AOC",,FALSE,
 Red wine,France,Bordeaux,Saint-Julien,Château Léoville Las Cases,Château Léoville Las Cases,1996,0.75,840,2488,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Deuxième Cru Classé, Saint-Julien AOC",,TRUE,1
 Red wine,France,Bordeaux,Saint-Julien,Château Léoville-Poyferré,Château Léoville-Poyferré,2017,0.75,360,2493,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Deuxième Cru Classé, Saint-Julien AOC",,FALSE,
-Red wine,France,Bordeaux,Saint-Julien,Château Léoville-Poyferré,Château Léoville-Poyferré,1995,0.75,390,2492,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Deuxième Cru Classé, Saint-Julien AOC",,TRUE,1
+Red wine,France,Bordeaux,Saint-Julien,Château Léoville-Poyferré,Château Léoville-Poyferré,1995,0.75,450,2492,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Deuxième Cru Classé, Saint-Julien AOC",,TRUE,1
 Red wine,France,Bordeaux,Pessac-Léognan,Château Malartic Lagravière,Château Malartic Lagravière Rouge,2019,0.75,150,2545,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Cru Classé de Graves, Pessac-Léognan AOC",,FALSE,
 Red wine,France,Bordeaux,Margaux,Château Margaux,Château Margaux,2016,0.75,1595,2548,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Premier Cru Classé, Margaux AOC",,FALSE,
 Red wine,France,Bordeaux,Margaux,Château Margaux,Château Margaux,2008,0.75,1650,2507,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Premier Cru Classé, Margaux AOC",,TRUE,1
@@ -568,7 +566,7 @@ Red wine,France,Bordeaux,Pauillac,Château Mouton Rothschild,Château Mouton Rot
 Red wine,France,Bordeaux,Pauillac,Château Mouton Rothschild,Château Mouton Rothschild,2010,0.75,2095,2557,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Premier Cru Classé, Pauillac AOC",,FALSE,
 Red wine,France,Bordeaux,Margaux,Château Palmer,Château Palmer,1995,0.75,1050,2511,"Cabernet Sauvignon, Merlot, Petit Verdot","Troisième Cru Classé, Margaux AOC",,TRUE,1
 Red wine,France,Bordeaux,Margaux,Château Palmer,Château Palmer,2005,0.75,1145,2549,"Cabernet Sauvignon, Merlot, Petit Verdot","Troisième Cru Classé, Margaux AOC",,FALSE,
-Red wine,France,Bordeaux,Pessac-Léognan,Château Pape Clément,Château Pape Clément,2015,0.75,335,2450,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Cru Classé de Graves, Pessac-Léognan AOC",,FALSE,
+Red wine,France,Bordeaux,Pessac-Léognan,Château Pape Clément,Château Pape Clément,2015,0.75,390,2450,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Cru Classé de Graves, Pessac-Léognan AOC",,FALSE,
 Red wine,France,Bordeaux,Entre-Deux-Mers,Château Paradis Casseuil,Château Paradis Casseuil,2022,0.75,80,2540,"Merlot, Cabernet Sauvignon",Bordeaux AOC,,FALSE,
 Red wine,France,Bordeaux,Saint-Émilion,Château Pavie,Château Pavie,2016,0.75,755,2564,"Merlot, Cabernet Franc, Cabernet Sauvignon","Premier Grand Cru Classé A, Saint-Émilion Grand Cru AOC",,TRUE,2
 Red wine,France,Bordeaux,Saint-Estèphe,Château Phélan Ségur,Frank Phélan,2018,0.75,115,2407,"Cabernet Sauvignon, Merlot","Second vin, Saint-Estèphe AOC",,FALSE,
@@ -578,7 +576,7 @@ Red wine,France,Bordeaux,Pauillac,Château Pichon-Longueville Baron,Château Pic
 Red wine,France,Bordeaux,Pauillac,Château Pichon-Longueville Baron,Château Pichon-Longueville Baron - MAGNUM,2015,1.5,1150,7408,"Cabernet Sauvignon, Merlot","Deuxième Cru Classé, Pauillac AOC",,FALSE,
 Red wine,France,Bordeaux,Pauillac,Château Pontet-Canet,Château Pontet-Canet,2020,0.75,400,2501,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Cinquième Cru Classé, Pauillac AOC",,FALSE,
 Red wine,France,Bordeaux,Margaux,Château Prieuré-Lichine,Château Prieuré-Lichine,2016,0.75,210,2512,"Cabernet Sauvignon, Merlot, Petit Verdot","Quatrième Cru Classé, Margaux AOC",,FALSE,
-Red wine,France,Bordeaux,Margaux,Château Rauzan-Ségla,Château Rauzan-Ségla,2005,0.75,420,2457,"Cabernet Sauvignon, Merlot, Petit Verdot, Cabernet Franc","Deuxième Cru Classé, Margaux AOC",,TRUE,1
+Red wine,France,Bordeaux,Margaux,Château Rauzan-Ségla,Château Rauzan-Ségla,2005,0.75,480,2457,"Cabernet Sauvignon, Merlot, Petit Verdot, Cabernet Franc","Deuxième Cru Classé, Margaux AOC",,TRUE,1
 Red wine,France,Bordeaux,Pessac-Léognan,Château Smith Haut Lafitte,Château Smith Haut Lafitte Rouge - MAGNUM,2018,1.5,610,6861,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Cru Classé de Graves, Pessac-Léognan AOC",,TRUE,2
 Red wine,France,Bordeaux,Haut-Médoc,Château Sociando-Mallet,Château Sociando-Mallet,2017,0.75,165,2494,"Cabernet Sauvignon, Merlot, Cabernet Franc",Haut-Médoc AOC,,FALSE,
 Red wine,France,Bordeaux,Pomerol,Château de Beauregard,Château de Beauregard,2018,0.75,210,2535,"Merlot, Cabernet Franc",Pomerol AOC,,FALSE,
@@ -669,7 +667,7 @@ Red wine,Italy,Veneto,Valpolicella,Dal Forno Romano,"Amarone della Valpolicella 
 Red wine,Italy,Veneto,Valpolicella,Quintarelli Giuseppe,Amarone della Valpolicella Classico,2017,0.75,720,8707,"Corvina, Corvinone, Rondinella, Cabernet Sauvignon, Nebbiolo, Croatina, Sangiovese",Amarone della Valpolicella Classico DOCG,,TRUE,1
 Red wine,Italy,Veneto,Valpolicella,Quintarelli Giuseppe,Amarone della Valpolicella Classico Riserva,2011,0.75,1410,8709,"Corvina, Corvinone, Rondinella",Amarone della Valpolicella Classico DOCG Riserva,,TRUE,1
 Red wine,Italy,Veneto,Valpolicella,Tommasi,Valpolicella Ripasso Classico Superiore,2020,0.75,100,9009,"Corvina, Rondinella, Corvinone",Valpolicella Ripasso Classico Superiore DOC,,FALSE,
-Red wine,Italy,Veneto,Valpolicella,Tommasi,Amarone della Valpolicella Classico,2021,0.75,165,9010,"Corvina, Corvinone, Rondinella, Oseleta",Amarone della Valpolicella Classico DOCG,,FALSE,
+Red wine,Italy,Veneto,Valpolicella,Tommasi,Amarone della Valpolicella Classico,2021,0.75,145,9010,"Corvina, Corvinone, Rondinella, Oseleta",Amarone della Valpolicella Classico DOCG,,FALSE,
 Red wine,Italy,Veneto,Valpolicella,Tommasi,Valpolicella Ripasso - MAGNUM,2020,1.5,160,7606,"Corvina, Rondinella, Corvinone",Valpolicella Ripasso Classico Superiore DOC,,FALSE,
 Red wine,Italy,Veneto,Valpolicella,Zymè,"""Kairos"" - HALF bt.",2017,0.375,100,5601,"Corvina, Corvinone, Rondinella, Cabernet Sauvignon, Cabernet Franc, Merlot, Syrah, Teroldego, Croatina, Oseleta, Sangiovese, Marzemino, Garganega, Trebbiano, Sauvignon Blanc",Veneto IGT,,FALSE,
 Red wine,Italy,Veneto,Valpolicella,Zymè,"""Kairos""",2018,0.75,200,2690,"Corvina, Corvinone, Rondinella, Cabernet Sauvignon, Cabernet Franc, Merlot, Syrah, Teroldego, Croatina, Oseleta, Sangiovese, Marzemino, Garganega, Trebbiano, Sauvignon Blanc",Veneto IGT,,FALSE,
