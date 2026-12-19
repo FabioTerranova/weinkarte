@@ -71,7 +71,7 @@ Sparkling,France,Champagne,Montagne de Reims,Ruinart,Blanc de Blancs,,0.75,220,3
 Sparkling,France,Champagne,Montagne de Reims,Ruinart,"""R"" de Ruinart - MAGNUM",,1.5,380,3033,"Pinot Noir, Chardonnay, Pinot Meunier",Champagne AOC – Brut,,FALSE,
 Sparkling,France,Champagne,Montagne de Reims,Ruinart,Blanc de Blancs - MAGNUM,,1.5,450,3039,Chardonnay,Champagne AOC – Blanc de Blancs – Brut,,FALSE,
 Sparkling,France,Champagne,Montagne de Reims,Ruinart,Brut Rosé - MAGNUM,,1.5,450,3059,"Chardonnay, Pinot Noir",Champagne AOC – Brut Rosé,,FALSE,
-Sparkling,France,Champagne,Côte des Blancs,Salon,"Cuvée ""S"" Le Mesnil - Blanc de Blancs",2015,0.75,2380,8565,Chardonnay,Champagne AOC – Grand Cru – Blanc de Blancs – Brut,,TRUE,1
+Sparkling,France,Champagne,Côte des Blancs,Salon,"Cuvée ""S"" Le Mesnil - Blanc de Blancs",2015,0.75,2380,3086,Chardonnay,Champagne AOC – Grand Cru – Blanc de Blancs – Brut,,TRUE,1
 Sparkling,France,Champagne,Côte de Sézanne,Ulysse Collin,"""Les Maillons""",2021,0.75,495,8791,Pinot Noir,Champagne AOC – Blanc de Noirs – Extra Brut,"Base 2021, 48 mois sur lies, dégorgement 2025",FALSE,
 Sparkling,France,Champagne,Coteaux du Petit Morin,Ulysse Collin,"""Les Pierrières"" Blanc de Blancs",2021,0.75,560,8792,Chardonnay,Champagne AOC – Blanc de Blancs – Extra Brut,"Base 2021, 48 mois sur lies, dégorgement 2025",FALSE,
 Sparkling,France,Champagne,Coteaux du Petit Morin,Ulysse Collin,"""Les Enfers""",2018,0.75,755,8794,Chardonnay,Champagne AOC – Blanc de Blancs – Extra Brut,"Base 2018, 72 mois sur lies, dégorgement 2024",TRUE,2
@@ -207,7 +207,7 @@ White wine,France,Burgundy,Côte de Beaune,Domaine Leflaive,Bâtard-Montrachet,2
 White wine,France,Burgundy,Côte de Beaune,Domaine Leflaive,Bâtard-Montrachet,2002,0.75,2450,1451,Chardonnay,Bâtard-Montrachet Grand Cru AOC,,TRUE,1
 White wine,France,Burgundy,Côte de Beaune,Domaine Leflaive,Bâtard-Montrachet,2023,0.75,2525,8826,Chardonnay,Bâtard-Montrachet Grand Cru AOC,,FALSE,
 White wine,France,Burgundy,Côte de Beaune,Domaine Leflaive,Chevalier-Montrachet,2022,0.75,2775,8825,Chardonnay,Chevalier-Montrachet Grand Cru AOC,,FALSE,
-White wine,France,Burgundy,Mâconnais,Domaine Mathias,"Pouilly-Fuissé ""Aux Quarts""",2023,0.75,160,2736,Chardonnay,Pouilly-Fuissé Premier Cru AOC,,FALSE,
+White wine,France,Burgundy,Mâconnais,Domaine Mathias,"Pouilly-Fuissé ""Aux Quarts""",2023,0.75,160,2739,Chardonnay,Pouilly-Fuissé Premier Cru AOC,,FALSE,
 White wine,France,Burgundy,Côte de Beaune,Domaine Rémi Jobard,Bourgogne Blanc Vieilles Vignes,2023,0.75,135,8827,Chardonnay,Bourgogne AOC,,FALSE,
 White wine,France,Burgundy,Côte de Beaune,Domaine Rémi Jobard,"Meursault ""Les Chevalières""",2023,0.75,265,8829,Chardonnay,Meursault AOC,,FALSE,
 White wine,France,Burgundy,Côte de Beaune,Domaine Rémi Jobard,Meursault Les Narvaux Blanc,2023,0.75,275,9105,Chardonnay,Meursault AOC,,FALSE,
