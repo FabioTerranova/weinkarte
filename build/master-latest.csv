@@ -425,9 +425,7 @@ Red wine,France,Burgundy,Côte de Beaune,Domaine de la Pousse d'Or,"Volnay 1er C
 Red wine,France,Burgundy,Côte de Beaune,Domaine de la Pousse d'Or,"Volnay 1er Cru ""Clos des 60 Ouvrées"" Monopole",2016,0.75,330,2491,Pinot Noir,Volnay Premier Cru AOC,,FALSE,
 Red wine,France,Burgundy,Côte de Nuits,Domaine de la Romanée-Conti,"Vosne-Romanée 1er Cru ""Cuvée Duvault-Blochet""",2023,0.75,1800,9107,Pinot Noir,Vosne-Romanée Premier Cru AOC,,TRUE,2
 Red wine,France,Burgundy,Côte de Beaune,Domaine de la Romanée-Conti,Corton,2023,0.75,1900,9108,Pinot Noir,Corton Grand Cru AOC,,TRUE,2
-Red wine,France,Burgundy,Côte de Nuits,Domaine de la Romanée-Conti,"Vosne-Romanée 1er Cru ""Cuvée Duvault-Blochet""",2022,0.75,1900,9077,Pinot Noir,Vosne-Romanée Premier Cru AOC,,TRUE,1
 Red wine,France,Burgundy,Côte de Nuits,Domaine de la Romanée-Conti,Échézeaux,2023,0.75,2000,9109,Pinot Noir,Échézeaux Grand Cru AOC,,TRUE,2
-Red wine,France,Burgundy,Côte de Beaune,Domaine de la Romanée-Conti,Corton,2022,0.75,2000,9078,Pinot Noir,Corton Grand Cru AOC,,TRUE,1
 Red wine,France,Burgundy,Côte de Nuits,Domaine de la Romanée-Conti,Échézeaux,2022,0.75,2100,9079,Pinot Noir,Échézeaux Grand Cru AOC,,TRUE,1
 Red wine,France,Burgundy,Côte de Nuits,Domaine de la Romanée-Conti,Grands Échézeaux,2023,0.75,2700,9110,Pinot Noir,Grands Échézeaux Grand Cru AOC,,TRUE,2
 Red wine,France,Burgundy,Côte de Nuits,Domaine de la Romanée-Conti,Grands Échézeaux,2022,0.75,2800,9080,Pinot Noir,Grands Échézeaux Grand Cru AOC,,TRUE,2
@@ -557,7 +555,7 @@ Red wine,France,Bordeaux,Saint-Julien,Château Léoville-Poyferré,Château Léo
 Red wine,France,Bordeaux,Pessac-Léognan,Château Malartic Lagravière,Château Malartic Lagravière Rouge,2019,0.75,150,2545,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Cru Classé de Graves, Pessac-Léognan AOC",,FALSE,
 Red wine,France,Bordeaux,Margaux,Château Margaux,Château Margaux,2016,0.75,1595,2548,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Premier Cru Classé, Margaux AOC",,FALSE,
 Red wine,France,Bordeaux,Margaux,Château Margaux,Château Margaux,2008,0.75,1650,2507,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Premier Cru Classé, Margaux AOC",,TRUE,1
-Red wine,France,Bordeaux,Saint-Estèphe,Château Meyney,Château Meyney,2009,0.75,150,2402,"Cabernet Sauvignon, Merlot, Petit Verdot, Cabernet Franc",Saint-Estèphe AOC,,FALSE,
+Red wine,France,Bordeaux,Saint-Estèphe,Château Meyney,Château Meyney,2021,0.75,150,2402,"Cabernet Sauvignon, Merlot, Petit Verdot, Cabernet Franc",Saint-Estèphe AOC,,FALSE,
 Red wine,France,Bordeaux,Lalande-de-Pomerol,Château Moncets,Château Moncets,2016,0.75,95,2455,"Merlot, Cabernet Franc",Lalande-de-Pomerol AOC,,FALSE,
 Red wine,France,Bordeaux,Pauillac,Château Mouton Rothschild,Château Mouton Rothschild,2015,0.75,1275,2558,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Premier Cru Classé, Pauillac AOC",,FALSE,
 Red wine,France,Bordeaux,Pauillac,Château Mouton Rothschild,Château Mouton Rothschild,2019,0.75,1750,2486,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Premier Cru Classé, Pauillac AOC",,TRUE,1
