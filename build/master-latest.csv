@@ -167,7 +167,7 @@ White wine,France,Loire,Centre-Loire,Domaine Roc de l'Abbaye,Pouilly-Fumé,2024,
 White wine,France,Loire,Centre-Loire,Domaine Vacheron,Sancerre,2023,0.75,130,8856,Sauvignon Blanc,Sancerre AOC,,FALSE,
 White wine,France,Loire,Centre-Loire,Domaine Vacheron,"Sancerre ""Les Romains""",2022,0.75,160,8857,Sauvignon Blanc,Sancerre AOC,,FALSE,
 White wine,France,Loire,Centre-Loire,J. de Villebois,"Sancerre ""Silex""",2022,0.75,150,9123,Sauvignon Blanc,Sancerre AOC,,FALSE,
-White wine,France,Loire,Centre-Loire,Ladoucette,Pouilly-Fumé,2022,0.75,125,1417,Sauvignon Blanc,Pouilly-Fumé AOC,,FALSE,
+White wine,France,Loire,Centre-Loire,Ladoucette,Pouilly-Fumé,2024,0.75,125,1417,Sauvignon Blanc,Pouilly-Fumé AOC,,FALSE,
 White wine,France,Loire,Centre-Loire,Ladoucette,"Pouilly-Fumé ""Baron de L""",2020,0.75,255,1412,Sauvignon Blanc,Pouilly-Fumé AOC,,FALSE,
 White wine,France,Loire,Centre-Loire,Ladoucette,Pouilly-Fumé - MAGNUM,2022,1.5,290,6533,Sauvignon Blanc,Pouilly-Fumé AOC,,FALSE,
 White wine,France,Loire,Centre-Loire,Ladoucette,"Pouilly-Fumé ""Baron de L"" - MAGNUM",2019,1.5,480,6401,Sauvignon Blanc,Pouilly-Fumé AOC,,FALSE,
@@ -339,7 +339,7 @@ Red wine,Switzerland,Graubünden,Bündner Herrschaft (Malans),Fromm,"""Benvenuto
 Red wine,Switzerland,Graubünden,Bündner Herrschaft (Malans),Fromm,"""Michel"" Malanser Pinot Noir",2022,0.75,220,8899,Pinot Noir,Graubünden AOC,,FALSE,
 Red wine,Switzerland,Graubünden,Bündner Herrschaft (Malans),Fromm,"""Selvenen"" Malanser Pinot Noir - MAGNUM",2022,1.5,280,8896,Pinot Noir,Graubünden AOC,,FALSE,
 Red wine,Switzerland,Graubünden,Bündner Herrschaft (Malans),Fromm,"""Schöpfi"" Malanser Pinot Noir",2022,0.75,300,8900,Pinot Noir,Graubünden AOC,,TRUE,2
-Red wine,Switzerland,Graubünden,Bündner Herrschaft (Fläsch),Gantenbein,Pinot Noir,2021,0.75,380,8889,Pinot Noir,Graubünden AOC,,FALSE,
+Red wine,Switzerland,Graubünden,Bündner Herrschaft (Fläsch),Gantenbein,Pinot Noir,2021,0.75,380,2206,Pinot Noir,Graubünden AOC,,FALSE,
 Red wine,Switzerland,Graubünden,Bündner Herrschaft (Jenins),Georg Schlegel,Jeninser Pinot Noir,2023,0.75,90,2228,Pinot Noir,Graubünden AOC,,FALSE,
 Red wine,Switzerland,Graubünden,Bündner Herrschaft (Jenins),Georg Schlegel,"""Pradafant"" - Jeninser Pinot Noir",2020,0.75,140,2203,Pinot Noir,Graubünden AOC,,FALSE,
 Red wine,Switzerland,Graubünden,Bündner Herrschaft (Jenins),Georg Schlegel,"""Classic"" - Pinot Noir - MAGNUM",2024,1.5,140,7207,Pinot Noir,Graubünden AOC,,TRUE,1
@@ -627,7 +627,7 @@ Red wine,Italy,Piedmont,Barolo,Elvio Cogno,"Barolo ""Ravera""",2018,0.75,235,900
 Red wine,Italy,Piedmont,Barbaresco,F.lli Giacosa,Barbaresco,2020,0.75,100,2618,Nebbiolo,Barbaresco DOCG,,FALSE,
 Red wine,Italy,Piedmont,Barolo,F.lli Giacosa,Barolo,2020,0.75,110,2632,Nebbiolo,Barolo DOCG,,FALSE,
 Red wine,Italy,Piedmont,Barbaresco,F.lli Giacosa,"Barbaresco Riserva Basarin ""Vigna Gianmatè""",2019,0.75,140,8700,Nebbiolo,Barbaresco DOCG Riserva,,TRUE,2
-Red wine,Italy,Piedmont,Langhe,Gaja,"""Sito Moresco""",2020,0.75,180,2625,"Nebbiolo, Merlot, Cabernet Sauvignon",Langhe DOC,,FALSE,
+Red wine,Italy,Piedmont,Langhe,Gaja,"""Sito Moresco""",2024,0.75,180,2625,"Nebbiolo, Merlot, Cabernet Sauvignon",Langhe DOC,,FALSE,
 Red wine,Italy,Piedmont,Langhe,Gaja,"""Sito Moresco"" - MAGNUM",2019,1.5,400,7613,"Nebbiolo, Merlot, Cabernet Sauvignon",Langhe DOC,,FALSE,
 Red wine,Italy,Piedmont,Barbaresco,Gaja,Barbaresco,2019,0.75,550,2615,Nebbiolo,Barbaresco DOCG,,FALSE,
 Red wine,Italy,Piedmont,Langhe,Giacomo Conterno,"Barbera d'Alba ""Vigna Francia"" Serralunga",2022,0.75,255,8682,Barbera,Barbera d'Alba DOC,,FALSE,
