@@ -94,7 +94,7 @@ Sparkling,England,Sussex,,Nyetimber Limited,Rosé,,0.75,195,3072,"Pinot Noir, Ch
 White wine,Switzerland,Graubünden,Bündner Herrschaft (Malans),Andrea Lauber,Freisamer,2019,0.75,95,1216,Freisamer,Graubünden AOC,,FALSE,
 White wine,Switzerland,Graubünden,Bündner Herrschaft (Fläsch),Christian Hermann,Chardonnay - HALF bt.,2024,0.375,75,4202,Chardonnay,Graubünden AOC,,FALSE,
 White wine,Switzerland,Graubünden,Bündner Herrschaft (Fläsch),Christian Hermann,Chardonnay,2024,0.75,90,1217,Chardonnay,Graubünden AOC,,FALSE,
-White wine,Switzerland,Graubünden,Bündner Herrschaft (Fläsch),Christian Hermann,Riesling,2022,0.75,110,1206,Riesling,Graubünden AOC,,FALSE,
+White wine,Switzerland,Graubünden,Bündner Herrschaft (Fläsch),Christian Hermann,Riesling,2023,0.75,110,1206,Riesling,Graubünden AOC,,FALSE,
 White wine,Switzerland,Graubünden,Bündner Herrschaft (Fläsch),Christian Hermann,Chardonnay - MAGNUM,2022,1.5,285,6202,Chardonnay,Graubünden AOC,,FALSE,
 White wine,Switzerland,Graubünden,Bündner Herrschaft (Malans),Donatsch,"Chardonnay ""Passion""",2021,0.75,185,1245,Chardonnay,Graubünden AOC,,FALSE,
 White wine,Switzerland,Graubünden,Bündner Herrschaft (Malans),Donatsch,"Completer ""Malanserrebe""",2024,0.75,265,1211,Completer,Graubünden AOC,,FALSE,
@@ -242,7 +242,6 @@ White wine,France,Burgundy,Côte de Beaune,Lucien Le Moine,"Chassagne-Montrachet
 White wine,France,Burgundy,Mâconnais,Manoir du Capucin,"Pouilly-Fuissé ""Clos de la Maison"" Monopole",2022,0.75,100,1443,Chardonnay,Pouilly-Fuissé AOC,,FALSE,
 White wine,France,Burgundy,Côte de Beaune,Philippe Pacalet,Meursault - Limozin,2019,0.75,260,1469,Chardonnay,Meursault AOC,,FALSE,
 White wine,France,Burgundy,Côte de Beaune,Philippe Pacalet,Meursault,2023,0.75,335,8840,Chardonnay,Meursault AOC,,FALSE,
-White wine,France,Burgundy,Côte de Beaune,Pierre-Yves Colin-Morey,"Saint-Aubin ""Hommage à Marguerite""",2020,0.75,270,1401,Chardonnay,Saint-Aubin AOC,,TRUE,2
 White wine,France,Burgundy,Chablis,René & Vincent Dauvissat,Chablis,2022,0.75,275,8580,Chardonnay,Chablis AOC,,TRUE,2
 White wine,France,Burgundy,Chablis,René & Vincent Dauvissat,"Chablis 1er Cru ""La Forest""",2022,0.75,370,8581,Chardonnay,Chablis Premier Cru AOC,,FALSE,
 White wine,France,Burgundy,Chablis,René & Vincent Dauvissat,"Chablis ""Les Clos""",2022,0.75,930,8582,Chardonnay,Chablis Grand Cru AOC,,TRUE,1
@@ -351,10 +350,9 @@ Red wine,Switzerland,Graubünden,Bündner Herrschaft (Jenins),Obrecht,Trocla Ner
 Red wine,Switzerland,Graubünden,Bündner Herrschaft (Jenins),Obrecht,Monolith,2022,0.75,185,2220,Pinot Noir,Graubünden AOC,,FALSE,
 Red wine,Switzerland,Graubünden,Bündner Herrschaft (Maienfeld),Schloss Salenegg,Blauburgunder Schloss Salenegg,2021,0.75,110,2202,Pinot Noir,Graubünden AOC,,FALSE,
 Red wine,Switzerland,Graubünden,Bündner Herrschaft (Maienfeld),Schloss Salenegg,Blauburgunder Schloss Salenegg - MAGNUM,2020,1.5,215,7205,Pinot Noir,Graubünden AOC,,FALSE,
-Red wine,Switzerland,Graubünden,Bündner Herrschaft (Jenins),Sprecher von Bernegg,"""Vom Lindenwingert"" - Pinot Noir",2019,0.75,120,2249,Pinot Noir,Graubünden AOC,,FALSE,
 Red wine,Switzerland,Graubünden,Bündner Herrschaft (Jenins),Sprecher von Bernegg,"""Vom Pfaffen/Calander"" - Pinot Noir",2020,0.75,155,2233,Pinot Noir,Graubünden AOC,,FALSE,
 Red wine,Switzerland,Graubünden,Bündner Herrschaft (Malans),Thomas Studach,Pinot Noir - HALF bt.,2021,0.375,155,8892,Pinot Noir,Graubünden AOC,,FALSE,
-Red wine,Switzerland,Graubünden,Bündner Herrschaft (Malans),Thomas Studach,Pinot Noir,2018,0.75,250,2219,Pinot Noir,Graubünden AOC,,FALSE,
+Red wine,Switzerland,Graubünden,Bündner Herrschaft (Malans),Thomas Studach,Pinot Noir,2019,0.75,250,2219,Pinot Noir,Graubünden AOC,,FALSE,
 Red wine,Switzerland,Graubünden,Bündner Herrschaft (Malans),Thomas Studach,Pinot Noir - MAGNUM,2018,1.5,500,7206,Pinot Noir,Graubünden AOC,,FALSE,
 Red wine,Switzerland,Graubünden,Bündner Herrschaft (Malans),Thürer Weine,Pinot Noir Selection,2024,0.75,120,2368,Pinot Noir,Graubünden AOC,,FALSE,
 Red wine,Switzerland,Graubünden,Bündner Herrschaft (Malans),Thürer Weine,Le Grand Pinot Noir Barrique,2023,0.75,220,2369,Pinot Noir,Graubünden AOC,,FALSE,
@@ -867,7 +865,7 @@ Alcohol free,Germany,Baden,,Saveur Drinks,Lapsang Tea - Blackberry - HALF bt.,,0
 Alcohol free,Germany,Baden,,Saveur Drinks,Sparkling White Tea - Bergamotte,,0.75,90,9115,—,Alkoholfrei,,TRUE,2
 Alcohol free,Germany,Mosel,,Winninger Sektmanufaktur C-Kloss,"Sparkling Tea Rosé ""Wildblumen-Lavendel""",,0.75,60,9119,—,Alkoholfrei,,FALSE,
 Alcohol free,Germany,Rheingau,,Domäne Schloss Johannisberg - Kolonne Null,Gelblack Alcohol-Free Riesling,,0.75,95,9126,de-alcoholised Riesling,Alkoholfrei,,FALSE,
-Alcohol free,Germany,,,Kolonne Null,Sauvignon Blanc Alkoholfreier Wein Bio,2024,0.75,60,9127,de-alcoholised Sauvignon Blanc,Alkoholfrei,,FALSE,
+Alcohol free,Germany,Rheinhessen,,Kolonne Null,Sauvignon Blanc Alkoholfreier Wein Bio,2024,0.75,60,9127,de-alcoholised Riesling,Alkoholfrei,,,
 Alcohol free,France,,,French Bloom,"""Le Blanc""",,0.75,95,3074,de-alcoholised Chardonnay,Alkoholfrei,,FALSE,
 Alcohol free,France,,,French Bloom,"""Le Rosé""",,0.75,120,3075,"de-alcoholised Chardonnay, Pinot Noir",Alkoholfrei,,TRUE,2
 Alcohol free,Italy,Trentino-Alto Adige,,Sparkling Rocco,Apfel Aperitivo Alkoholfrei,,0.75,30,9129,Apple,Alkoholfrei,,FALSE,
