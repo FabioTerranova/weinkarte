@@ -241,7 +241,6 @@ White wine,France,Burgundy,Côte de Beaune,Lucien Le Moine,"Chassagne-Montrachet
 White wine,France,Burgundy,Mâconnais,Manoir du Capucin,"Pouilly-Fuissé ""Clos de la Maison"" Monopole",2022,0.75,100,1443,Chardonnay,Pouilly-Fuissé AOC,,FALSE,
 White wine,France,Burgundy,Côte de Beaune,Philippe Pacalet,Meursault - Limozin,2019,0.75,260,1469,Chardonnay,Meursault AOC,,FALSE,
 White wine,France,Burgundy,Côte de Beaune,Philippe Pacalet,Meursault,2023,0.75,335,8840,Chardonnay,Meursault AOC,,FALSE,
-White wine,France,Burgundy,Chablis,René & Vincent Dauvissat,Chablis,2022,0.75,275,8580,Chardonnay,Chablis AOC,,TRUE,2
 White wine,France,Burgundy,Chablis,René & Vincent Dauvissat,"Chablis 1er Cru ""La Forest""",2022,0.75,370,8581,Chardonnay,Chablis Premier Cru AOC,,FALSE,
 White wine,France,Burgundy,Chablis,René & Vincent Dauvissat,"Chablis ""Les Clos""",2022,0.75,930,8582,Chardonnay,Chablis Grand Cru AOC,,TRUE,1
 White wine,France,Bordeaux,Saint-Estèphe,Château Cos d'Estournel,Château Cos d'Estournel Blanc,2021,0.75,430,2741,"Sauvignon Blanc, Sémillon",Bordeaux Blanc AOC,,FALSE,
@@ -321,7 +320,6 @@ Rosé,France,Provence,Bandol,Château de Pibarnon,Nuances Rosé,2021,0.75,145,88
 Rosé,France,Provence,,Château d'Esclans,Whispering Angel,2025,0.75,70,3508,"Grenache, Cinsault, Rolle, Syrah",Côtes de Provence AOC,,FALSE,
 Rosé,France,Provence,,Château d'Esclans,Les Clans,2018,0.75,150,3515,"Grenache, Rolle",Côtes de Provence AOC,,FALSE,
 Rosé,France,Provence,,Domaines Ott,Château de Selle Rosé,2025,0.75,130,8615,"Grenache, Cinsault, Mourvèdre, Syrah",Côtes de Provence AOC,,FALSE,
-Red wine,Switzerland,Graubünden,Bündner Herrschaft (Fläsch),Christian Hermann,Pinot Noir - HALF bt.,2024,0.375,55,5206,Pinot Noir,Graubünden AOC,,FALSE,
 Red wine,Switzerland,Graubünden,Bündner Herrschaft (Fläsch),Christian Hermann,Fläscher Pinot Noir,2024,0.75,100,2201,Pinot Noir,Graubünden AOC,,FALSE,
 Red wine,Switzerland,Graubünden,Bündner Herrschaft (Fläsch),Christian Hermann,"Pinot Noir ""H""",2022,0.75,210,2248,Pinot Noir,Graubünden AOC,,FALSE,
 Red wine,Switzerland,Graubünden,Bündner Herrschaft (Fläsch),Christian Hermann,Fläscher Pinot Noir - MAGNUM,2018,1.5,230,7201,Pinot Noir,Graubünden AOC,,TRUE,1
@@ -620,7 +618,6 @@ Red wine,Italy,Piedmont,Barolo,Elvio Cogno,"Barolo ""Ravera""",2017,0.75,220,264
 Red wine,Italy,Piedmont,Barolo,Elvio Cogno,"Barolo ""Ravera""",2018,0.75,235,9006,Nebbiolo,Barolo DOCG,,FALSE,
 Red wine,Italy,Piedmont,Barbaresco,F.lli Giacosa,Barbaresco,2020,0.75,100,2618,Nebbiolo,Barbaresco DOCG,,FALSE,
 Red wine,Italy,Piedmont,Barolo,F.lli Giacosa,Barolo,2020,0.75,110,2632,Nebbiolo,Barolo DOCG,,FALSE,
-Red wine,Italy,Piedmont,Barbaresco,F.lli Giacosa,"Barbaresco Riserva Basarin ""Vigna Gianmatè""",2019,0.75,140,8700,Nebbiolo,Barbaresco DOCG Riserva,,TRUE,2
 Red wine,Italy,Piedmont,Langhe,Gaja,"""Sito Moresco""",2024,0.75,180,2625,"Nebbiolo, Merlot, Cabernet Sauvignon",Langhe DOC,,FALSE,
 Red wine,Italy,Piedmont,Langhe,Gaja,"""Sito Moresco"" - MAGNUM",2019,1.5,400,7613,"Nebbiolo, Merlot, Cabernet Sauvignon",Langhe DOC,,FALSE,
 Red wine,Italy,Piedmont,Barbaresco,Gaja,Barbaresco,2019,0.75,550,2615,Nebbiolo,Barbaresco DOCG,,FALSE,
@@ -654,7 +651,7 @@ Red wine,Italy,Lombardy,Valtellina,Mamete Prevostini,"""Strata"" Sforzato di Val
 Red wine,Italy,Trentino-Alto Adige,Terlano,Cantina Terlan,"Lagrein Riserva ""Gries""",2022,0.75,105,9222,Lagrein,Alto Adige DOC Riserva,,FALSE,
 Red wine,Italy,Trentino-Alto Adige,Bolzano (Gries),Weingut & Klosterkellerei Muri Gries,Lagrein Riserva - Südtirol,2021,0.75,310,9007,Lagrein,Alto Adige DOC Riserva,,FALSE,
 Red wine,Italy,Veneto,Valpolicella,Bertani,Amarone della Valpolicella Classico,2008,0.75,485,1744,"Corvina, Rondinella",Amarone della Valpolicella Classico DOCG,,FALSE,
-Red wine,Italy,Veneto,Valpolicella,Dal Forno Romano,"Valpolicella Superiore ""Vigneto di Monte Lodoletta""",2013,0.75,240,2698,"Corvina, Corvinone, Rondinella, Croatina, Oseleta",Valpolicella Superiore DOC,,FALSE,
+Red wine,Italy,Veneto,Valpolicella,Dal Forno Romano,"Valpolicella Superiore ""Vigneto di Monte Lodoletta""",2014,0.75,240,2698,"Corvina, Corvinone, Rondinella, Croatina, Oseleta",Valpolicella Superiore DOC,,FALSE,
 Red wine,Italy,Veneto,Valpolicella,Dal Forno Romano,"Amarone della Valpolicella ""Monte Lodoletta""",2017,0.75,700,8710,"Corvina, Corvinone, Rondinella, Croatina, Oseleta",Amarone della Valpolicella DOCG,,FALSE,
 Red wine,Italy,Veneto,Valpolicella,Quintarelli Giuseppe,Amarone della Valpolicella Classico,2017,0.75,720,8707,"Corvina, Corvinone, Rondinella, Cabernet Sauvignon, Nebbiolo, Croatina, Sangiovese",Amarone della Valpolicella Classico DOCG,,TRUE,1
 Red wine,Italy,Veneto,Valpolicella,Quintarelli Giuseppe,Amarone della Valpolicella Classico Riserva,2011,0.75,1410,8709,"Corvina, Corvinone, Rondinella",Amarone della Valpolicella Classico DOCG Riserva,,TRUE,1
