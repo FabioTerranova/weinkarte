@@ -48,7 +48,7 @@ Sparkling,France,Champagne,Montagne de Reims,Laurent-Perrier,"""La Cuvée"" - MA
 Sparkling,France,Champagne,Montagne de Reims,Laurent-Perrier,"""Grand Siècle"" Itération N°26",,0.75,380,3050,"Chardonnay, Pinot Noir",Champagne AOC – Brut,,FALSE,
 Sparkling,France,Champagne,Montagne de Reims,Laurent-Perrier,Cuvée Rosé - MAGNUM,,1.5,520,3028,Pinot Noir,Champagne AOC – Brut Rosé,,FALSE,
 Sparkling,France,Champagne,Montagne de Reims,Louis Roederer,Brut,,0.75,180,3034,"Pinot Noir, Chardonnay, Pinot Meunier",Champagne AOC – Brut,,TRUE,2
-Sparkling,France,Champagne,Montagne de Reims,Louis Roederer,Cristal,2009,0.75,735,3036,"Chardonnay, Pinot Noir",Champagne AOC – Brut,,FALSE,
+Sparkling,France,Champagne,Montagne de Reims,Louis Roederer,Cristal,2014,0.75,735,3036,"Chardonnay, Pinot Noir",Champagne AOC – Brut,,FALSE,
 Sparkling,France,Champagne,Montagne de Reims,Louis Roederer,Cristal Rosé,2008,0.75,1100,3053,"Pinot Noir, Chardonnay",Champagne AOC – Brut Rosé,,FALSE,
 Sparkling,France,Champagne,Montagne de Reims,Louis Roederer,Cristal - MAGNUM,2012,1.5,1815,3038,"Chardonnay, Pinot Noir",Champagne AOC – Brut,,FALSE,
 Sparkling,France,Champagne,Vallée de la Marne,Moët & Chandon,"""Impérial"" - HALF bt.",,0.375,80,3000,"Pinot Noir, Pinot Meunier, Chardonnay",Champagne AOC – Brut,,TRUE,2
@@ -249,7 +249,6 @@ White wine,France,Bordeaux,Pauillac,Château Lynch-Bages,Blanc de Lynch-Bages,20
 White wine,France,Bordeaux,Entre-Deux-Mers,Château Paradis Casseuil,Château Paradis Casseuil Blanc,2024,0.75,80,2737,"Sauvignon Blanc, Sémillon",Bordeaux Blanc AOC,,FALSE,
 White wine,France,Bordeaux,Entre-Deux-Mers,Château Thieuley,Château Thieuley Blanc,2023,0.75,75,1479,"Sauvignon Blanc, Sémillon",Bordeaux Blanc AOC,,FALSE,
 White wine,France,Bordeaux,Sauternes,Château d'Yquem,"""Y"" Ygrec de Château d'Yquem",2022,0.75,445,2739,"Sauvignon Blanc, Sémillon",Bordeaux Blanc AOC,,FALSE,
-White wine,France,Rhône,Rhône Septentrionale,Alain Voge,"Saint-Péray ""Terres Boisées""",2014,0.75,120,1437,Marsanne,Saint-Péray AOC,,TRUE,1
 White wine,France,Rhône,Rhône Septentrionale,Domaine Bernard Gripa,"Saint-Joseph ""Le Berceau"" Blanc",2016,0.75,190,1456,Marsanne,Saint-Joseph AOC,,TRUE,2
 White wine,France,Rhône,Rhône Septentrionale,Domaine Jean-Louis Chave,"""Blanche"" Hermitage Blanc",2020,0.75,190,8848,"Marsanne, Roussanne",Hermitage AOC,,FALSE,
 White wine,France,Rhône,Rhône Septentrionale,Domaine Jean-Louis Chave,L'Hermitage Blanc,2019,0.75,580,1424,"Marsanne, Roussanne",Hermitage AOC,,FALSE,
@@ -452,7 +451,6 @@ Red wine,France,Burgundy,Côte de Beaune,Laurent Ponsot,"Beaune 1er Cru ""Cuvée
 Red wine,France,Burgundy,Côte de Nuits,Laurent Ponsot,"Chambolle-Musigny ""Cuvée de la Violette""",2022,0.75,290,8965,Pinot Noir,Chambolle-Musigny AOC,,FALSE,
 Red wine,France,Burgundy,Côte de Nuits,Laurent Ponsot,"Chambolle-Musigny 1er Cru Les Charmes ""Cuvée du Tilleul""",2020,0.75,475,8966,Pinot Noir,Chambolle-Musigny Premier Cru AOC,,TRUE,2
 Red wine,France,Burgundy,Côte de Nuits,Laurent Ponsot,"Griotte-Chambertin Grand Cru ""Cuvée du Saule""",2021,0.75,1505,8967,Pinot Noir,Griotte-Chambertin Grand Cru AOC,,FALSE,
-Red wine,France,Burgundy,Côte de Beaune,Lucien Le Moine,Bourgogne Rouge,2022,0.75,430,8933,Pinot Noir,Bourgogne AOC,,FALSE,
 Red wine,France,Burgundy,Côte de Nuits,Lucien Le Moine,Clos de la Roche,2022,0.75,4440,8934,Pinot Noir,Clos de la Roche Grand Cru AOC,,FALSE,
 Red wine,France,Burgundy,Côte de Nuits,Lucien Le Moine,Romanée-Saint-Vivant,2022,0.75,5965,8935,Pinot Noir,Romanée-Saint-Vivant Grand Cru AOC,,FALSE,
 Red wine,France,Burgundy,Côte de Nuits,Olivier Bernstein,"Chambolle-Musigny 1er Cru ""Les Lavrottes""",2015,0.75,590,8942,Pinot Noir,Chambolle-Musigny Premier Cru AOC,,TRUE,1
@@ -538,7 +536,7 @@ Red wine,France,Bordeaux,Pomerol,Château Le Pin,Château Le Pin,2006,0.75,5300,
 Red wine,France,Bordeaux,Pessac-Léognan,Château Lespault-Martillac,Château Lespault-Martillac Rouge,2019,0.75,100,2482,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot",Pessac-Léognan AOC,,FALSE,
 Red wine,France,Bordeaux,Pauillac,Château Lynch-Bages,Echo de Lynch-Bages,2017,0.75,190,2499,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Second vin, Pauillac AOC",,FALSE,
 Red wine,France,Bordeaux,Pauillac,Château Lynch-Bages,Château Lynch-Bages,2015,0.75,415,2555,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Cinquième Cru Classé, Pauillac AOC",,TRUE,1
-Red wine,France,Bordeaux,Pauillac,Château Lynch-Bages,Château Lynch-Bages - MAGNUM,2016,1.5,855,6865,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Cinquième Cru Classé, Pauillac AOC",,TRUE,2
+Red wine,France,Bordeaux,Pauillac,Château Lynch-Bages,Château Lynch-Bages - MAGNUM,2018,1.5,855,6865,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Cinquième Cru Classé, Pauillac AOC",,TRUE,2
 Red wine,France,Bordeaux,Saint-Julien,Château Léoville Las Cases,Château Léoville Las Cases,2016,0.75,755,2569,"Cabernet Sauvignon, Merlot, Cabernet Franc","Deuxième Cru Classé, Saint-Julien AOC",,FALSE,
 Red wine,France,Bordeaux,Saint-Julien,Château Léoville Las Cases,Château Léoville Las Cases,1996,0.75,840,2488,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Deuxième Cru Classé, Saint-Julien AOC",,TRUE,1
 Red wine,France,Bordeaux,Saint-Julien,Château Léoville-Poyferré,Château Léoville-Poyferré,2017,0.75,360,2493,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Deuxième Cru Classé, Saint-Julien AOC",,FALSE,
@@ -566,7 +564,7 @@ Red wine,France,Bordeaux,Pauillac,Château Pichon-Longueville Baron,Château Pic
 Red wine,France,Bordeaux,Pauillac,Château Pontet-Canet,Château Pontet-Canet,2020,0.75,400,2501,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Cinquième Cru Classé, Pauillac AOC",,FALSE,
 Red wine,France,Bordeaux,Margaux,Château Prieuré-Lichine,Château Prieuré-Lichine,2016,0.75,210,2512,"Cabernet Sauvignon, Merlot, Petit Verdot","Quatrième Cru Classé, Margaux AOC",,FALSE,
 Red wine,France,Bordeaux,Margaux,Château Rauzan-Ségla,Château Rauzan-Ségla,2005,0.75,480,2457,"Cabernet Sauvignon, Merlot, Petit Verdot, Cabernet Franc","Deuxième Cru Classé, Margaux AOC",,TRUE,1
-Red wine,France,Bordeaux,Pessac-Léognan,Château Smith Haut Lafitte,Château Smith Haut Lafitte Rouge - MAGNUM,2018,1.5,610,6861,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Cru Classé de Graves, Pessac-Léognan AOC",,TRUE,2
+Red wine,France,Bordeaux,Pessac-Léognan,Château Smith Haut Lafitte,Château Smith Haut Lafitte Rouge - MAGNUM,2018,1.5,610,6861,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Cru Classé de Graves, Pessac-Léognan AOC",,TRUE,1
 Red wine,France,Bordeaux,Haut-Médoc,Château Sociando-Mallet,Château Sociando-Mallet,2017,0.75,165,2494,"Cabernet Sauvignon, Merlot, Cabernet Franc",Haut-Médoc AOC,,FALSE,
 Red wine,France,Bordeaux,Pomerol,Château de Beauregard,Château de Beauregard,2018,0.75,210,2535,"Merlot, Cabernet Franc",Pomerol AOC,,FALSE,
 Red wine,France,Bordeaux,Lalande-de-Pomerol,Château de Chambrun,Château de Chambrun,2020,0.75,135,8978,"Merlot, Cabernet Franc",Lalande-de-Pomerol AOC,,FALSE,
@@ -593,7 +591,7 @@ Red wine,France,Rhône,Rhône Méridionale,Domaine du Vieux Télégraphe,"""Tél
 Red wine,France,Rhône,Rhône Méridionale,Domaine du Vieux Télégraphe,"""La Crau"" Châteauneuf-du-Pape",2021,0.75,235,8990,"Grenache, Mourvèdre, Syrah, Cinsault",Châteauneuf-du-Pape AOC,,FALSE,
 Red wine,France,Rhône,Rhône Méridionale,Domaine du Vieux Télégraphe,"""La Crau"" Châteauneuf-du-Pape",2018,0.75,260,2460,"Grenache, Mourvèdre, Syrah, Cinsault",Châteauneuf-du-Pape AOC,,TRUE,1
 Red wine,France,Rhône,Rhône Méridionale,Domaine du Vieux Télégraphe,"""La Crau"" Châteauneuf-du-Pape",2009,0.75,335,2571,"Grenache, Mourvèdre, Syrah, Cinsault",Châteauneuf-du-Pape AOC,,FALSE,
-Red wine,France,Rhône,,J.L. Chave Sélection,"Côtes-du-Rhône ""Mon Cœur""",2023,0.75,55,2475,"Grenache, Syrah",Côtes-du-Rhône AOC,,FALSE,
+Red wine,France,Rhône,Rhône Septentrionale,J.L. Chave Sélection,"Côtes-du-Rhône ""Mon Cœur""",2023,0.75,55,2475,"Grenache, Syrah",Côtes-du-Rhône AOC,,FALSE,
 Red wine,France,Rhône,Rhône Septentrionale,J.L. Chave Sélection,"""Offerus"" Saint-Joseph",2022,0.75,95,8985,Syrah,Saint-Joseph AOC,,FALSE,
 Red wine,France,Rhône,Rhône Septentrionale,J.L. Chave Sélection,"Hermitage ""Farconnet""",2021,0.75,190,8986,Syrah,Hermitage AOC,,FALSE,
 Red wine,France,Rhône,Rhône Méridionale,Rotem & Mounir Saouma,"""Omnia"" Châteauneuf-du-Pape",2019,0.75,245,8991,"Grenache, Syrah, Mourvèdre",Châteauneuf-du-Pape AOC,,FALSE,
@@ -715,7 +713,7 @@ Red wine,Italy,Tuscany,Val di Cornia (Suvereto),Petra,Toscana Hebo,2022,0.75,70,
 Red wine,Italy,Tuscany,Val di Cornia (Suvereto),Petra,Quercegobbe - Merlot,2023,0.75,100,8712,Merlot,Toscana IGT,,FALSE,
 Red wine,Italy,Tuscany,Val di Cornia (Suvereto),Petra,Toscana Hebo - MAGNUM,2023,1.5,140,7607,"Sangiovese, Merlot, Cabernet Sauvignon",Toscana IGT,,FALSE,
 Red wine,Italy,Tuscany,Montalcino,Poggio Antico,Rosso di Montalcino,2020,0.75,120,8733,Sangiovese,Rosso di Montalcino DOC,,FALSE,
-Red wine,Italy,Tuscany,Montalcino,Poggio Antico,Brunello di Montalcino,2018,0.75,210,2607,Sangiovese,Brunello di Montalcino DOCG,,FALSE,
+Red wine,Italy,Tuscany,Montalcino,Poggio Antico,Brunello di Montalcino Riserva  ,2020,0.75,210,2607,Sangiovese,Brunello di Montalcino DOCG,,FALSE,
 Red wine,Italy,Tuscany,Montepulciano,Poliziano,Vino Nobile di Montepulciano,2021,0.75,95,2661,Sangiovese,Vino Nobile di Montepulciano DOCG,,FALSE,
 Red wine,Italy,Tuscany,Montalcino,Ridolfi,Brunello di Montalcino,2017,0.75,120,9019,Sangiovese,Brunello di Montalcino DOCG,,FALSE,
 Red wine,Italy,Tuscany,Montalcino,Ridolfi,"Brunello di Montalcino ""Mercatale"" Riserva",2017,0.75,210,9020,Sangiovese,Brunello di Montalcino DOCG Riserva,,FALSE,
