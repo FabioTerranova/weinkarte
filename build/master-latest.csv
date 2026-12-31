@@ -410,7 +410,7 @@ Red wine,France,Burgundy,Côte de Beaune,Domaine Jacques Prieur,"Beaune 1er Cru 
 Red wine,France,Burgundy,Côte de Nuits,Domaine Rossignol-Trapet,Gevrey-Chambertin Vieilles Vignes,2022,0.75,190,2518,Pinot Noir,Gevrey-Chambertin AOC,,FALSE,
 Red wine,France,Burgundy,Côte de Nuits,Domaine Trapet Père et Fils,"Gevrey-Chambertin ""Ostrea""",2017,0.75,290,2470,Pinot Noir,Gevrey-Chambertin AOC,,FALSE,
 Red wine,France,Burgundy,Côte de Beaune,Domaine de Courcel,"Pommard 1er Cru ""Grand Clos des Épenots""",2016,0.75,380,2444,Pinot Noir,Pommard Premier Cru AOC,,TRUE,2
-Red wine,France,Burgundy,Côte de Nuits,Domaine de la Pousse d'Or,Chambolle-Musigny - HALF bt.,2019,0.375,135,5408,Pinot Noir,Chambolle-Musigny AOC,,FALSE,
+Red wine,France,Burgundy,Côte de Nuits,Domaine de la Pousse d'Or,Chambolle-Musigny - HALF bt.,2020,0.375,135,5408,Pinot Noir,Chambolle-Musigny AOC,,FALSE,
 Red wine,France,Burgundy,Côte de Nuits,Domaine de la Pousse d'Or,Chambolle-Musigny,2022,0.75,260,8921,Pinot Noir,Chambolle-Musigny AOC,,FALSE,
 Red wine,France,Burgundy,Côte de Beaune,Domaine de la Pousse d'Or,"Volnay 1er Cru ""Les Caillerets""",2022,0.75,270,8922,Pinot Noir,Volnay Premier Cru AOC,,FALSE,
 Red wine,France,Burgundy,Côte de Nuits,Domaine de la Pousse d'Or,Chambolle-Musigny,2020,0.75,290,2410,Pinot Noir,Chambolle-Musigny AOC,,FALSE,
@@ -483,7 +483,6 @@ Red wine,France,Bordeaux,Pomerol,Château La Conseillante,Château La Conseillan
 Red wine,France,Bordeaux,Saint-Estèphe,Château Montrose,Château Montrose,2015,0.75,445,2566,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Deuxième Cru Classé, Saint-Estèphe AOC",,FALSE,
 Red wine,France,Bordeaux,Saint-Estèphe,Château Montrose,Château Montrose,2018,0.75,530,2568,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Deuxième Cru Classé, Saint-Estèphe AOC",,FALSE,
 Red wine,France,Bordeaux,Saint-Émilion,Château Angélus,Château Angélus,2015,0.75,1250,2497,"Merlot, Cabernet Franc","Premier Grand Cru Classé A, Saint-Émilion Grand Cru AOC",,FALSE,
-Red wine,France,Bordeaux,Pauillac,Château Batailley,Château Batailley,2018,0.75,270,2417,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Cinquième Cru Classé, Pauillac AOC",,TRUE,2
 Red wine,France,Bordeaux,Saint-Julien,Château Beychevelle,Château Beychevelle,2022,0.75,295,2567,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Quatrième Cru Classé, Saint-Julien AOC",,FALSE,
 Red wine,France,Bordeaux,Saint-Julien,Château Branaire-Ducru,Château Branaire-Ducru,2009,0.75,350,2536,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Quatrième Cru Classé, Saint-Julien AOC",,FALSE,
 Red wine,France,Bordeaux,Margaux,Château Brane-Cantenac,Baron de Brane,2020,0.75,130,2508,"Cabernet Sauvignon, Merlot, Cabernet Franc","Second vin, Margaux AOC",,FALSE,
@@ -615,6 +614,7 @@ Red wine,Italy,Piedmont,Barolo,Elvio Cogno,"Barolo ""Ravera""",2017,0.75,220,264
 Red wine,Italy,Piedmont,Barolo,Elvio Cogno,"Barolo ""Ravera""",2018,0.75,235,9006,Nebbiolo,Barolo DOCG,,FALSE,
 Red wine,Italy,Piedmont,Barbaresco,F.lli Giacosa,Barbaresco,2020,0.75,100,2618,Nebbiolo,Barbaresco DOCG,,FALSE,
 Red wine,Italy,Piedmont,Barolo,F.lli Giacosa,Barolo,2020,0.75,110,2632,Nebbiolo,Barolo DOCG,,FALSE,
+Red wine,Italy,Piedmont,Barbaresco,F.lli Giacosa,"Barbaresco Riserva Basarin ""Vigna Gianmatè""",2019,0.75,140,8700,Nebbiolo,Barbaresco DOCG Riserva,,FALSE,
 Red wine,Italy,Piedmont,Langhe,Gaja,"""Sito Moresco""",2024,0.75,180,2625,"Nebbiolo, Merlot, Cabernet Sauvignon",Langhe DOC,,FALSE,
 Red wine,Italy,Piedmont,Langhe,Gaja,"""Sito Moresco"" - MAGNUM",2019,1.5,400,7613,"Nebbiolo, Merlot, Cabernet Sauvignon",Langhe DOC,,FALSE,
 Red wine,Italy,Piedmont,Barbaresco,Gaja,Barbaresco,2019,0.75,550,2615,Nebbiolo,Barbaresco DOCG,,FALSE,
