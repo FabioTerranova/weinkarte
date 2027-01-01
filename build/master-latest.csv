@@ -114,7 +114,7 @@ White wine,Switzerland,Graubünden,Bündner Herrschaft (Fläsch),Weingut Davaz,"
 White wine,Switzerland,Thurgau,Thurtal (Uesslingen-Iselisberg),Weingut Lenz,Cuvée 1844 Grüner Veltliner,2018,0.75,95,1249,Grüner Veltliner,Thurgau AOC,,FALSE,
 White wine,Switzerland,Ticino,Sottoceneri,Castello Luigi,Chardonnay,2018,0.75,290,1229,Chardonnay,Ticino DOC,,FALSE,
 White wine,Switzerland,Ticino,Sottoceneri,Castello di Morcote,Bianco - Merlot-Chardonnay,2021,0.75,175,1215,"Merlot, Chardonnay",Ticino DOC Bianco,,FALSE,
-White wine,Switzerland,Ticino,Sottoceneri,Guido Brivio,Bianco Rovere - Merlot,2023,0.75,120,1218,Merlot,Ticino DOC Bianco,,FALSE,
+White wine,Switzerland,Ticino,Sottoceneri,Guido Brivio,Bianco Rovere - Merlot,2025,0.75,120,1218,Merlot,Ticino DOC Bianco,,FALSE,
 White wine,Switzerland,Ticino,Sottoceneri,Guido Brivio,Bianco Rovere - Merlot - MAGNUM,2022,1.5,250,6201,Merlot,Ticino DOC Bianco,,FALSE,
 White wine,Switzerland,Neuchâtel,Cressier,Domaine Ruedin by Jacques Tatasciore,Chasselas,2022,0.75,65,1244,Chasselas,Neuchâtel AOC,,FALSE,
 White wine,Switzerland,Neuchâtel,Cressier,Domaine Ruedin by Jacques Tatasciore,"Chasselas ""Les Chaux""",2022,0.75,90,1233,Chasselas,Neuchâtel AOC,,FALSE,
@@ -122,7 +122,7 @@ White wine,Switzerland,Vaud,Lavaux,Domaine Blaise Duboux,Dézaley Haut de Pierre
 White wine,Switzerland,Vaud,La Côte,Domaine la Colombe,Féchy La Colombe,2021,0.75,60,8808,Chasselas,Féchy – La Côte AOC,,FALSE,
 White wine,Switzerland,Vaud,Chablais,H. Badoux,"Aigle ""Les Murailles"" - HALF bt.",2024,0.375,40,4204,Chasselas,Aigle – Chablais AOC,,FALSE,
 White wine,Switzerland,Vaud,Chablais,H. Badoux,"Aigle ""Les Murailles"" - 0,7 l",2023,0.7,70,1209,Chasselas,Aigle – Chablais AOC,,FALSE,
-White wine,Switzerland,Vaud,Chablais,H. Badoux,"Aigle ""Les Murailles"" - MAGNUM",2022,1.5,150,6203,Chasselas,Aigle – Chablais AOC,,FALSE,
+White wine,Switzerland,Vaud,Chablais,H. Badoux,"Aigle ""Les Murailles"" - MAGNUM",2025,1.5,150,6203,Chasselas,Aigle – Chablais AOC,,FALSE,
 White wine,Switzerland,Valais,Sierre,Histoire d'Enfer,Petite Arvine Réserve,2019,0.75,170,1232,Petite Arvine,Valais AOC Réserve,,FALSE,
 White wine,Switzerland,Valais,Sierre,Histoire d'Enfer,Humagne Blanche Réserve,2023,0.75,170,8804,Humagne Blanche,Valais AOC Réserve,,FALSE,
 White wine,Switzerland,Valais,Sierre,Histoire d'Enfer,Petite Arvine Réserve Vieilles Vignes,2022,0.75,160,8805,Petite Arvine,Valais AOC Réserve Vieilles Vignes,,FALSE,
@@ -185,7 +185,6 @@ White wine,France,Burgundy,Côte de Beaune,Domaine François Carillon,Puligny-Mo
 White wine,France,Burgundy,Côte de Beaune,Domaine François Carillon,"Puligny-Montrachet 1er Cru ""Les Champs Gain""",2023,0.75,370,8817,Chardonnay,Puligny-Montrachet Premier Cru AOC,,FALSE,
 White wine,France,Burgundy,Côte de Beaune,Domaine François Carillon,Puligny-Montrachet - MAGNUM,2023,1.5,490,6403,Chardonnay,Puligny-Montrachet AOC,,FALSE,
 White wine,France,Burgundy,Chablis,Domaine Gérard Duplessis,"Chablis Premier Cru ""Fourchaume""",2020,0.75,185,8578,Chardonnay,Chablis Premier Cru AOC,,FALSE,
-White wine,France,Burgundy,Côte de Beaune,Domaine Guy Amiot et Fils,"Chassagne-Montrachet 1er Cru ""Les Vergers""",2020,0.75,260,1468,Chardonnay,Chassagne-Montrachet Premier Cru AOC,,TRUE,2
 White wine,France,Burgundy,Côte de Beaune,Domaine Jacques Prieur,"Meursault ""Clos de Mazeray"" Monopole",2023,0.75,355,2732,Chardonnay,Meursault AOC,,FALSE,
 White wine,France,Burgundy,Côte de Beaune,Domaine Jacques Prieur,"Puligny-Montrachet 1er Cru ""Les Combettes""",2023,0.75,455,2733,Chardonnay,Puligny-Montrachet Premier Cru AOC,,FALSE,
 White wine,France,Burgundy,Chablis,Domaine Jean Collet & Fils,"Chablis 1er Cru ""Montée de Tonnerre""",2023,0.75,195,8579,Chardonnay,Chablis Premier Cru AOC,,FALSE,
@@ -392,7 +391,6 @@ Red wine,France,Burgundy,Côte de Beaune,Arnaud Baillot,Pommard,2022,0.75,160,89
 Red wine,France,Burgundy,Côte de Nuits,Arnaud Baillot,Gevrey-Chambertin ,2023,0.75,190,8940,Pinot Noir,Gevrey-Chambertin AOC,,FALSE,
 Red wine,France,Burgundy,Côte de Nuits,Arnaud Baillot,Vosne-Romanée,2023,0.75,235,8938,Pinot Noir,Vosne-Romanée AOC,,FALSE,
 Red wine,France,Burgundy,Côte de Beaune,Arnaud Baillot,"Volnay 1er Cru ""Les Mitans""",2022,0.75,255,8941,Pinot Noir,Volnay Premier Cru AOC,,FALSE,
-Red wine,France,Burgundy,Côte de Beaune,Chanson Père & Fils,"Pernand-Vergelesses 1er Cru ""Les Vergelesses""",2021,0.75,135,2473,Pinot Noir,Pernand-Vergelesses Premier Cru AOC,,FALSE,
 Red wine,France,Burgundy,Côte de Beaune,Chanson Père & Fils,"Beaune 1er Cru ""Clos des Fèves"" Monopole",2017,0.75,280,2456,Pinot Noir,Beaune Premier Cru AOC,,FALSE,
 Red wine,France,Burgundy,Côte de Beaune,Clos du Moulin aux Moines,"Bourgogne ""Clos de la Perrière"" Monopole",2022,0.75,120,2445,Pinot Noir,Bourgogne AOC,,FALSE,
 Red wine,France,Burgundy,Côte de Nuits,Domaine Comte Georges de Vogüé,Chambolle-Musigny,2022,0.75,990,8926,Pinot Noir,Chambolle-Musigny AOC,,FALSE,
@@ -494,7 +492,7 @@ Red wine,France,Bordeaux,Saint-Émilion,Château Cheval Blanc,Château Cheval Bl
 Red wine,France,Bordeaux,Saint-Émilion,Château Cheval Blanc,Château Cheval Blanc - MAGNUM,2005,1.5,6375,6863,"Cabernet Franc, Merlot","Premier Grand Cru Classé A, Saint-Émilion Grand Cru AOC",,TRUE,1
 Red wine,France,Bordeaux,Saint-Estèphe,Château Cos d'Estournel,Château Cos d'Estournel,2010,0.75,655,2565,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Deuxième Cru Classé, Saint-Estèphe AOC",,FALSE,
 Red wine,France,Bordeaux,Saint-Estèphe,Château Cos d'Estournel,Château Cos d'Estournel,2012,0.75,1200,2425,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Deuxième Cru Classé, Saint-Estèphe AOC",,FALSE,
-Red wine,France,Bordeaux,Saint-Julien,Château Ducru-Beaucaillou,Château Ducru-Beaucaillou,2018,0.75,630,2439,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Deuxième Cru Classé, Saint-Julien AOC",,TRUE,1
+Red wine,France,Bordeaux,Saint-Julien,Château Ducru-Beaucaillou,Château Ducru-Beaucaillou,2020,0.75,630,2439,"Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot","Deuxième Cru Classé, Saint-Julien AOC",,TRUE,1
 Red wine,France,Bordeaux,Moulis-en-Médoc,Château Dutruch Grand Poujeaux,Château Dutruch Grand Poujeaux,2016,0.75,90,2538,"Cabernet Sauvignon, Merlot, Petit Verdot",Moulis-en-Médoc AOC,,FALSE,
 Red wine,France,Bordeaux,Saint-Émilion,Château Figeac,Château Figeac,2018,0.75,680,2447,"Cabernet Sauvignon, Cabernet Franc, Merlot","Premier Grand Cru Classé B, Saint-Émilion Grand Cru AOC",,FALSE,
 Red wine,France,Bordeaux,Pomerol,Château Gazin,Château Gazin,2017,0.75,270,2500,"Merlot, Cabernet Sauvignon, Cabernet Franc",Pomerol AOC,,FALSE,
